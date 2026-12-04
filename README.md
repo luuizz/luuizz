@@ -56,7 +56,7 @@ Lista atualizada automaticamente todos os dias. Clique em um grupo para ver os p
 
 | Projeto | Sobre | Stack | Demo | Atualizado |
 | --- | --- | --- | --- | --- |
-| [bankboost](https://github.com/luuizz/bankboost) | Projeto do curso Codeboost, com o boilerplate do Vite | Laravel, TypeScript, Tailwind | [Abrir](https://bankboost.netlify.app/) | nov/2026 |
+| [bankboost](https://github.com/luuizz/bankboost) | Projeto do curso Codeboost, com o boilerplate do Vite | Laravel, TypeScript, Tailwind | [Abrir](https://bankboost.netlify.app/) | dez/2026 |
 
 </details>
 
